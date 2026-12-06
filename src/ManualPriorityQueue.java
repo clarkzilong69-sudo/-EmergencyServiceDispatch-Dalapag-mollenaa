@@ -13,3 +13,12 @@ public class ManualPriorityQueue {
         if (size == queue.length) {
             return false;
         }
+  int position = size;
+
+        while (position > 0 &&
+               queue[position - 1].getPriority()
+               > incident.getPriority()) {
+
+            queue[position] = queue[position - 1];
+            position--;
+        }
