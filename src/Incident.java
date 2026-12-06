@@ -30,3 +30,19 @@ public class Incident {
     public int getPriority() {
         return priority;
     }
+ public String getPriorityName() {
+
+        switch (priority) {
+            case 1:
+                return "High";
+
+            case 2:
+                return "Medium";
+
+            case 3:
+                return "Low";
+
+            default:
+                return "Unknown";
+        }
+    }
