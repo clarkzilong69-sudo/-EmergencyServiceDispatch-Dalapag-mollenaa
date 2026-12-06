@@ -27,3 +27,8 @@ public class ManualPriorityQueue {
 
         return true;
     }
+ public Incident dequeue() {
+
+        if (isEmpty()) {
+            return null;
+        }
