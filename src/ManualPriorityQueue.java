@@ -22,3 +22,8 @@ public class ManualPriorityQueue {
             queue[position] = queue[position - 1];
             position--;
         }
+          queue[position] = incident;
+        size++;
+
+        return true;
+    }
