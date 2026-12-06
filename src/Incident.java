@@ -23,3 +23,10 @@ public class Incident {
     public String getReporter() {
         return reporter;
     }
+    public String getLocation() {
+        return location;
+    }
+
+    public int getPriority() {
+        return priority;
+    }
