@@ -16,4 +16,10 @@ public class Incident {
         this.status = "Pending";
     }
 
+    public String getIncidentID() {
+        return incidentID;
+    }
 
+    public String getReporter() {
+        return reporter;
+    }
