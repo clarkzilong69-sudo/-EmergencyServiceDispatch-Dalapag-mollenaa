@@ -8,3 +8,8 @@ public class ManualPriorityQueue {
         queue = new Incident[capacity];
         size = 0;
     }
+     public boolean enqueue(Incident incident) {
+
+        if (size == queue.length) {
+            return false;
+        }
