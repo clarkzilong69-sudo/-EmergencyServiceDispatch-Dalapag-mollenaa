@@ -1,0 +1,6 @@
+/dist/
+*.class
+/build/
+/nbproject/private/
+/.idea/
+/.vscode/
